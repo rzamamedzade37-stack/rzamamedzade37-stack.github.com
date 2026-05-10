@@ -1,0 +1,23 @@
+.sales{
+    width: 100vw;
+    height: max-content;
+    display: grid;
+    grid-template-columns:  40vw 40vw ;
+    row-gap: 50px;;
+    column-gap: 70px ;
+}
+.Bilder{
+background: linear-gradient(0.25turn, rgb(97, 24, 122),rgb(0, 187, 255));
+   color: rgba(0, 255, 98, 0.979);
+   width: 25vw;
+   padding: 2vw;
+   border-radius: 20px;
+   margin-bottom: 5vh;
+}
+body{
+  background: linear-gradient(0.25turn, rgb(24, 209, 132),rgb(217, 0, 255));
+   color: rgb(0, 255, 98);
+}
+.Bilder img{
+ width: 100%;
+}
